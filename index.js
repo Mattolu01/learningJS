@@ -55,7 +55,7 @@ console.log("Moving" + "foroward")
 
 
 // Template Literals(tp)
-// Tp is a stream but an advanced stream that has a feature or the ability to hold a variable. To use/call "tp", you will have to use the dollar sign "$" and curly bracket "{}", and then the variable goes into the curly bracket. Example below:
+// Tp is a string but an advanced string that has a feature or the ability to hold a variable. To use/call "tp", you will have to use the dollar sign "$" and curly bracket "{}", and then the variable goes into the curly bracket. Example below:
 
 let m = "Available"
 console.log(m)
@@ -74,3 +74,33 @@ console.log(add1)
 console.log(add2)
 console.log(add3)
 console.log(add4)
+
+// Greater>/Less< than and "equal to" sign
+
+console.log(4 > 3)
+console.log(4 > 7)
+console.log(4 == 3)
+console.log(4 === 3)
+console.log(3 == 3)
+// It is advisable to always use the three equal to sign than two because using the three does a strict check on the data type. The two equals to sign checks the value to bring result, while the three equal to sign checks both the data type and the value to determine result.
+
+console.log(3 >= 3)
+
+let averagescore = 50;
+let maxscore = 100;
+let olu = 89;
+let Bode = 50.1;
+let Bruno = 47.9;
+let Titi = 50;
+// let maxscore = 50;
+
+// if (50 == 50) { console.log("It is a Pass") } else { console.log("It is not a Pass") }
+
+// if (51 == 50) { console.log("It is a Pass") } else { console.log("It is not a Pass") }
+
+// if (51 == 50) { console.log("It is a Pass") } else { console.log("It is not a Pass") }
+
+if (averagescore <= olu) { console.log("Pass") } else { console.log("Did not pass") }
+if (averagescore <= Bode) { console.log("Pass") } else { console.log("Did not pass") }
+if (averagescore > Bruno) { console.log("Try again") } else { console.log("Pass") }
+if (averagescore >= Titi) { console.log("Pass") } else { console.log("Try again") }
